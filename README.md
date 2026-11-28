@@ -11,7 +11,7 @@
 Building and customizing business solutions on **Odoo 17 / 18** — from custom modules to tailored ERP features.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-ashraf-b96a132b1)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.ahmedashraf1@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.ashraf.odoo@gmail.com)
 [![Phone](https://img.shields.io/badge/Phone-+20_112_591_6446-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201125916446)
 
 </div>
